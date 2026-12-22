@@ -1,6 +1,6 @@
 <?php
 
-$conn = new mysqli("localhost", "root", "", "ca234");
+$conn = new mysqli("localhost", "root", "", "C1230428");
 
 if ($conn->connect_error) {
     http_response_code(500);
